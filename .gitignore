@@ -1,0 +1,50 @@
+# Sentinel Ridge Cybersecurity Labs
+# Identity Governance and Administration
+# Repository Security Safeguards
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.secret
+*.password
+
+# Private keys and certificate stores
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.jceks
+keystorepw
+
+# Sensitive application configuration
+config.xml
+docker-compose.yml
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Database backups and recovery archives
+backups/
+*.dump
+*.sql
+*.bak
+*.backup
+*.tar
+*.tar.gz
+*.zip
+SHA256SUMS
+
+# Application logs and runtime data
+*.log
+*.pid
+logs/
+tmp/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
